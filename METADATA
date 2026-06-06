@@ -1,11 +1,12 @@
 name: "libdivsufsort"
 description: "A lightweight suffix-sorting library"
 third_party {
-  url {
-    type: ARCHIVE
-    value: "https://github.com/y-256/libdivsufsort/archive/refs/tags/2.0.0.tar.gz"
+  identifier {
+    type: "Git"
+    value: "https://github.com/y-256/libdivsufsort.git"
+    version: "27e5f48af54c229b539709ca367b7f0d7dd82dd1"
+    closest_version: "2.0.0"
   }
-  version: "2.0.0"
   license_type: NOTICE
   last_upgrade_date {
     year: 2008
